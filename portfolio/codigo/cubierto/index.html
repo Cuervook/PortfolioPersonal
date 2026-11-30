@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Que no te falte el cubierto | TikTok</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-icon">
+                <i class="fas fa-utensils"></i>
+            </div>
+            <div class="loader-text">Que no te falte el cubierto</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Screen -->
+    <div class="auth-screen" id="authScreen">
+        <div class="auth-container">
+            <div class="auth-card">
+                <!-- Auth Tabs -->
+                <div class="auth-tabs">
+                    <button class="auth-tab active" id="tabLogin">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Iniciar Sesión
+                    </button>
+                    <button class="auth-tab" id="tabRegister">
+                        <i class="fas fa-user-plus"></i>
+                        Crear Cuenta
+                    </button>
+                </div>
+
+                <!-- Login Form -->
+                <div class="auth-form" id="loginForm">
+                    <div class="auth-header">
+                        <div class="auth-logo">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h1>¡Bienvenido!</h1>
+                        <p>Iniciá sesión para continuar</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-user"></i>
+                            Usuario o Email
+                        </label>
+                        <input type="text" id="loginUsername" placeholder="Tu usuario o email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-lock"></i>
+                            Contraseña
+                        </label>
+                        <div class="password-input">
+                            <input type="password" id="loginPassword" placeholder="••••••••" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox">
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                            Recordarme
+                        </label>
+                        <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    
+                    <button type="button" class="auth-btn primary" id="loginBtn">
+                        <span>Iniciar Sesión</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    
+                    <div class="auth-divider">
+                        <span>o continuá con</span>
+                    </div>
+                    
+                    <div class="social-buttons">
+                        <button type="button" class="auth-btn social google">
+                            <i class="fab fa-google"></i>
+                        </button>
+                        <button type="button" class="auth-btn social facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </button>
+                        <button type="button" class="auth-btn social apple">
+                            <i class="fab fa-apple"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="demo-info">
+                        <p><strong>Demo:</strong> admin / 123456</p>
+                    </div>
+                </div>
+
+                <!-- Register Form -->
+                <div class="auth-form hidden" id="registerForm">
+                    <div class="auth-header">
+                        <div class="auth-logo">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h1>Creá tu cuenta</h1>
+                        <p>Unite a la comunidad de cocina</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-envelope"></i>
+                            Email
+                        </label>
+                        <input type="email" id="registerEmail" placeholder="tu@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-at"></i>
+                            Nombre de usuario
+                        </label>
+                        <input type="text" id="registerUsername" placeholder="ej: juancocina" required>
+                        <span class="input-hint">Solo letras, números y guiones bajos</span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-id-card"></i>
+                            Nombre completo
+                        </label>
+                        <input type="text" id="registerName" placeholder="Tu nombre y apellido" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-lock"></i>
+                            Contraseña
+                        </label>
+                        <div class="password-input">
+                            <input type="password" id="registerPassword" placeholder="Mínimo 6 caracteres" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="password-strength" id="passwordStrength">
+                            <div class="strength-bar"></div>
+                            <span class="strength-text">Seguridad de la contraseña</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-birthday-cake"></i>
+                            Fecha de nacimiento
+                        </label>
+                        <input type="date" id="registerBirthdate" required>
+                    </div>
+                    
+                    <div class="terms-check">
+                        <label class="checkbox">
+                            <input type="checkbox" id="acceptTerms" required>
+                            <span class="checkmark"></span>
+                            <span>Acepto los <a href="#">Términos</a> y <a href="#">Política de Privacidad</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="button" class="auth-btn primary" id="registerBtn">
+                        <span>Crear Cuenta Gratis</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    
+                    <div class="auth-divider">
+                        <span>o registrate con</span>
+                    </div>
+                    
+                    <div class="social-buttons">
+                        <button type="button" class="auth-btn social google">
+                            <i class="fab fa-google"></i>
+                        </button>
+                        <button type="button" class="auth-btn social facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </button>
+                        <button type="button" class="auth-btn social apple">
+                            <i class="fab fa-apple"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="auth-bg">
+                <div class="bg-shape shape-1"></div>
+                <div class="bg-shape shape-2"></div>
+                <div class="bg-shape shape-3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div class="app-container" id="appContainer" style="display: none;">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <span class="logo-text">Cubiento</span>
+            </div>
+            
+            <div class="nav-items">
+                <a href="#" class="nav-item active" data-page="feed">
+                    <div class="nav-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <span>Inicio</span>
+                </a>
+                <a href="#" class="nav-item" data-page="explore">
+                    <div class="nav-icon">
+                        <i class="fas fa-compass"></i>
+                    </div>
+                    <span>Explorar</span>
+                </a>
+                <a href="#" class="nav-item" data-page="create">
+                    <div class="nav-icon create-btn">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <span>Crear</span>
+                </a>
+                <a href="#" class="nav-item" data-page="messages">
+                    <div class="nav-icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <span>Mensajes</span>
+                </a>
+                <a href="#" class="nav-item" data-page="profile">
+                    <div class="nav-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <span>Perfil</span>
+                </a>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="user-profile" id="sidebarProfile">
+                    <img src="https://via.placeholder.com/40/D32F2F/FFFFFF?text=U" alt="Profile" id="sidebarAvatar">
+                    <div class="user-info">
+                        <span class="user-name" id="sidebarUsername">Usuario</span>
+                        <span class="user-handle" id="sidebarHandle">@usuario</span>
+                    </div>
+                </div>
+                <button class="logout-btn" id="logoutBtn">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Feed Page -->
+            <div class="page active" id="feedPage">
+                <header class="top-bar">
+                    <div class="tabs">
+                        <div class="tab active">Para ti</div>
+                        <div class="tab">Siguiendo</div>
+                        <div class="tab">Cocina</div>
+                    </div>
+                </header>
+
+                <div class="video-feed" id="videoFeed">
+                    <!-- Videos will be loaded here -->
+                </div>
+
+                <div class="nav-arrows">
+                    <button class="nav-arrow" id="prevVideo">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                    <button class="nav-arrow" id="nextVideo">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Explore Page -->
+            <div class="page" id="explorePage">
+                <div class="explore-header">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Buscar videos, usuarios, hashtags...">
+                    </div>
+                </div>
+                
+                <div class="explore-categories">
+                    <button class="category-btn active">Todos</button>
+                    <button class="category-btn">Cocina</button>
+                    <button class="category-btn">Recetas</button>
+                    <button class="category-btn">Ofertas</button>
+                    <button class="category-btn">Tendencias</button>
+                </div>
+                
+                <div class="explore-grid" id="exploreGrid">
+                    <!-- Videos will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Create Page -->
+            <div class="page" id="createPage">
+                <div class="create-container">
+                    <div class="create-header">
+                        <h2>Crear nuevo video</h2>
+                        <p>Compartí tu contenido con el mundo</p>
+                    </div>
+                    
+                    <div class="upload-zone" id="uploadZone">
+                        <div class="upload-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <h3>Arrastrá tu video acá</h3>
+                        <p>o hacé clic para seleccionar</p>
+                        <span class="upload-formats">MP4, MOV, AVI • Máx. 100MB • 15 seg a 3 min</span>
+                        <input type="file" id="videoUpload" accept="video/*" hidden>
+                    </div>
+                    
+                    <div class="create-form hidden" id="createForm">
+                        <div class="video-preview-container">
+                            <video id="previewVideo" controls></video>
+                        </div>
+                        
+                        <div class="form-section">
+                            <div class="form-group">
+                                <label>Título del video *</label>
+                                <input type="text" id="videoTitle" placeholder="Ej: ¡Nuevo producto disponible!" maxlength="100">
+                                <span class="char-count"><span id="titleCount">0</span>/100</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Descripción</label>
+                                <textarea id="videoDescription" placeholder="Contale a tu audiencia sobre este video..." maxlength="500" rows="3"></textarea>
+                                <span class="char-count"><span id="descCount">0</span>/500</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Hashtags</label>
+                                <input type="text" id="videoHashtags" placeholder="#Cocina #Utensilios #Ofertas">
+                                <span class="hashtag-suggestions" id="hashtagSuggestions">
+                                    <span class="suggested-tag">#Cocina</span>
+                                    <span class="suggested-tag">#Recetas</span>
+                                    <span class="suggested-tag">#Ofertas</span>
+                                    <span class="suggested-tag">#EnvíoGratis</span>
+                                </span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Categoría</label>
+                                <select id="videoCategory">
+                                    <option value="cocina">Cocina</option>
+                                    <option value="recetas">Recetas</option>
+                                    <option value="ofertas">Ofertas</option>
+                                    <option value="tutorial">Tutoriales</option>
+                                    <option value="entretenimiento">Entretenimiento</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Vista previa (thumbnail)</label>
+                                <div class="thumbnail-options">
+                                    <button class="thumbnail-btn active" data-thumb="auto">Automática</button>
+                                    <button class="thumbnail-btn" data-thumb="custom">Subir imagen</button>
+                                </div>
+                                <input type="file" id="thumbnailUpload" accept="image/*" hidden>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button class="secondary-btn" id="cancelUpload">Cancelar</button>
+                            <button class="primary-btn" id="publishVideo">
+                                <i class="fas fa-paper-plane"></i>
+                                Publicar video
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Messages Page -->
+            <div class="page" id="messagesPage">
+                <div class="messages-container">
+                    <div class="messages-list">
+                        <div class="messages-header">
+                            <h3>Mensajes</h3>
+                        </div>
+                        <div class="conversations" id="conversations">
+                            <!-- Conversations will be loaded here -->
+                        </div>
+                    </div>
+                    
+                    <div class="chat-area" id="chatArea">
+                        <div class="chat-placeholder">
+                            <i class="fas fa-comment-dots"></i>
+                            <h3>Seleccioná una conversación</h3>
+                            <p>Elegí un chat para empezar a hablar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Page -->
+            <div class="page" id="profilePage">
+                <div class="profile-container">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <img src="https://via.placeholder.com/100/D32F2F/FFFFFF?text=U" alt="Profile" id="profileAvatar">
+                            <button class="edit-avatar-btn" id="editAvatarBtn">
+                                <i class="fas fa-camera"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="profile-info">
+                            <h1 id="profileUsername">Usuario</h1>
+                            <p class="profile-handle" id="profileHandle">@usuario</p>
+                            
+                            <div class="profile-stats">
+                                <div class="stat">
+                                    <span class="stat-value" id="profileFollowing">0</span>
+                                    <span class="stat-label">Siguiendo</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value" id="profileFollowers">0</span>
+                                    <span class="stat-label">Seguidores</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value" id="profileLikes">0</span>
+                                    <span class="stat-label">Me gusta</span>
+                                </div>
+                            </div>
+                            
+                            <p class="profile-bio" id="profileBio">¡Bienvenido a Que no te falte el cubierto! 🔥</p>
+                            
+                            <div class="profile-actions">
+                                <button class="primary-btn" id="editProfileBtn">
+                                    <i class="fas fa-edit"></i>
+                                    Editar perfil
+                                </button>
+                                <button class="secondary-btn" id="shareProfileBtn">
+                                    <i class="fas fa-share"></i>
+                                    Compartir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-tabs">
+                        <button class="profile-tab active" data-tab="videos">
+                            <i class="fas fa-video"></i>
+                            Videos
+                        </button>
+                        <button class="profile-tab" data-tab="liked">
+                            <i class="fas fa-heart"></i>
+                            Me gusta
+                        </button>
+                        <button class="profile-tab" data-tab="saved">
+                            <i class="fas fa-bookmark"></i>
+                            Guardados
+                        </button>
+                    </div>
+                    
+                    <div class="profile-content">
+                        <div class="videos-grid" id="profileVideos">
+                            <!-- User's videos will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Trending Sidebar -->
+        <aside class="trending-sidebar">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Buscar">
+            </div>
+
+            <div class="trending-section">
+                <h3>
+                    <i class="fas fa-fire"></i>
+                    Tendencias
+                </h3>
+                <div class="trending-list" id="trendingList">
+                    <!-- Trending will be loaded here -->
+                </div>
+            </div>
+
+            <div class="trending-section">
+                <h3>
+                    <i class="fas fa-user-plus"></i>
+                    Cuentas sugeridas
+                </h3>
+                <div class="suggested-list" id="suggestedList">
+                    <!-- Suggested accounts will be loaded here -->
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <div class="footer-links">
+                    <a href="#">Acerca de</a>
+                    <a href="#">Prensa</a>
+                    <a href="#">Empleo</a>
+                    <a href="#">Contacto</a>
+                </div>
+                <p class="copyright">© 2026 Que no te falte el cubierto</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal" id="editProfileModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Editar perfil</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="edit-avatar-section">
+                    <img src="https://via.placeholder.com/100/D32F2F/FFFFFF?text=U" alt="Profile" id="editAvatarPreview">
+                    <button class="change-photo-btn" id="changePhotoBtn">
+                        <i class="fas fa-camera"></i>
+                        Cambiar foto
+                    </button>
+                    <input type="file" id="avatarUpload" accept="image/*" hidden>
+                </div>
+                
+                <div class="form-group">
+                    <label>Nombre de usuario</label>
+                    <input type="text" id="editUsername" placeholder="Tu usuario">
+                </div>
+                
+                <div class="form-group">
+                    <label>Nombre completo</label>
+                    <input type="text" id="editFullName" placeholder="Tu nombre">
+                </div>
+                
+                <div class="form-group">
+                    <label>Biografía</label>
+                    <textarea id="editBio" placeholder="Contanos sobre vos..." rows="3"></textarea>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="secondary-btn" id="cancelEdit">Cancelar</button>
+                <button class="primary-btn" id="saveProfile">Guardar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Player Modal -->
+    <div class="modal video-modal" id="videoPlayerModal">
+        <div class="modal-content video-player-content">
+            <button class="modal-close video-close">&times;</button>
+            
+            <div class="video-player-container">
+                <video id="modalVideo" controls></video>
+            </div>
+            
+            <div class="video-sidebar-modal">
+                <div class="sidebar-item" data-action="like">
+                    <div class="item-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <span class="item-count">0</span>
+                </div>
+                
+                <div class="sidebar-item" data-action="comment">
+                    <div class="item-icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <span class="item-count">0</span>
+                </div>
+                
+                <div class="sidebar-item" data-action="bookmark">
+                    <div class="item-icon">
+                        <i class="fas fa-bookmark"></i>
+                    </div>
+                    <span class="item-count">0</span>
+                </div>
+                
+                <div class="sidebar-item" data-action="share">
+                    <div class="item-icon">
+                        <i class="fas fa-share"></i>
+                    </div>
+                    <span class="item-count">0</span>
+                </div>
+            </div>
+            
+            <div class="video-info-modal">
+                <div class="user-row">
+                    <img src="https://via.placeholder.com/40/D32F2F/FFFFFF?text=U" alt="User" id="modalUserAvatar">
+                    <div class="user-details">
+                        <span class="username" id="modalUsername">@usuario</span>
+                        <span class="user-handle" id="modalUserHandle">Usuario</span>
+                    </div>
+                    <button class="follow-btn" id="modalFollowBtn">Seguir</button>
+                </div>
+                
+                <p class="description" id="modalDescription">Descripción del video</p>
+                
+                <div class="hashtags" id="modalHashtags">
+                    <!-- Hashtags will be loaded here -->
+                </div>
+                
+                <div class="music-info">
+                    <i class="fas fa-music"></i>
+                    <span>Sonido original</span>
+                </div>
+                
+                <div class="comments-section">
+                    <h4>Comentarios</h4>
+                    <div class="comments-list" id="modalComments">
+                        <!-- Comments will be loaded here -->
+                    </div>
+                    
+                    <div class="comment-input">
+                        <input type="text" placeholder="Agregar comentario..." id="commentInput">
+                        <button class="send-btn" id="sendComment">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMessage">Acción completada</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

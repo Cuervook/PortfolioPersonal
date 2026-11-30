@@ -1,0 +1,571 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO // Cuervo Thiago — Edición Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Capas de efectos visuales del sistema -->
+    <div class="fx-layer" aria-hidden="true">
+        <div class="grid-floor"></div>
+        <div class="particles" id="particles"></div>
+        <div class="scanlines"></div>
+        <div class="vignette"></div>
+    </div>
+
+    <!-- HUD superior -->
+    <header class="top-hud" aria-hidden="true">
+        <span class="hud-brand">◈ SYS.PORTFOLIO <b>//</b> v2.6</span>
+        <span class="hud-sector" id="hud-sector">SECTOR: MENÚ PRINCIPAL</span>
+        <span class="hud-status"><i></i> ONLINE</span>
+    </header>
+
+    <div class="portfolio-wrapper">
+
+        <!-- Libro / consola -->
+        <div class="book-open">
+
+            <!-- Portada -->
+            <button class="book-cover-front" type="button" aria-label="Iniciar el portfolio">
+                <span class="corner tl"></span><span class="corner tr"></span>
+                <span class="corner bl"></span><span class="corner br"></span>
+                <span class="cover-glow"></span>
+                <div class="book-cover-front-content">
+                    <div class="cover-top">
+                        <span class="cover-tag">PLAYER 01 <b>·</b> EEST N°5</span>
+                        <span class="level-badge">LV <b>01</b></span>
+                    </div>
+
+                    <div class="cover-center">
+                        <span class="cover-eyebrow">// ARCHIVO PERSONAL</span>
+                        <h1 class="book-title" data-text="PORTFOLIO">PORTFOLIO</h1>
+                        <h2 class="book-subtitle">Cuervo Thiago</h2>
+                        <span class="cover-line"></span>
+                        <span class="cover-note">FORMACIÓN <b>·</b> PROYECTOS <b>·</b> EXPERIENCIAS</span>
+                    </div>
+
+                    <div class="cover-bottom">
+                        <span class="cover-action press-start">▶ PRESIONA PARA INICIAR <i>→</i></span>
+                        <span class="cover-hint">[ ENTER ] &nbsp;·&nbsp; [ → ] &nbsp;·&nbsp; CLICK</span>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Contratapa -->
+            <div class="book-cover-back" aria-hidden="true" inert>
+                <span class="corner tl"></span><span class="corner tr"></span>
+                <span class="corner bl"></span><span class="corner br"></span>
+                <div class="back-cover-content">
+                    <span class="back-kicker">◈ CREDITS // THANKS FOR PLAYING</span>
+                    <h2>Gracias, profesores</h2>
+                    <span class="cover-line"></span>
+                    <p>Quiero agradecer a todos los profesores que me acompañaron a lo largo de este trayecto. Gracias por compartir sus conocimientos, por su dedicación y por ayudarme a crecer.</p>
+                    <p>Me llevo una gran capacidad para seguir aprendiendo y afrontar nuevos desafíos. Gran parte de lo que soy y de lo que puedo hacer hoy es gracias a ustedes.</p>
+                    <span class="back-signature">Cuervo Thiago</span>
+                    <span class="back-school">EEST N.º 5 · BERAZATEGUI · 2026</span>
+                </div>
+            </div>
+
+            <!-- Páginas interiores -->
+            <div class="book-pages">
+                <aside class="book-left" aria-hidden="true">
+                    <span class="folio-kicker">◈ SAVE SLOT 01 / CUERVO THIAGO</span>
+                    <div class="left-content">
+                        <span class="chapter-label">— CHAPTER —</span>
+                        <span class="chapter-number" id="chapter-number">01</span>
+                        <h2 id="chapter-title">Sobre mí</h2>
+                        <p id="chapter-description">Una presentación de mi formación, intereses y objetivos.</p>
+                        <div class="xp-wrap">
+                            <div class="xp-meta"><span>PROGRESO</span><span id="xp-label">10%</span></div>
+                            <div class="xp-bar"><i id="xp-fill"></i></div>
+                        </div>
+                        <div class="chapter-ornament"><span></span><i></i><span></span></div>
+                    </div>
+                    <span class="folio-bottom">EEST N° 5 · BERAZATEGUI</span>
+                </aside>
+
+                <!-- Página 1: Curriculum -->
+                <div class="book-page page-1">
+                    <div class="page-content">
+                        <div class="cv-header">
+                            <div class="cv-photo"><img src="perfil.jpeg" alt="Foto de perfil de Thiago Cuervo"></div>
+                            <div class="cv-id">
+                                <span class="cv-kicker">CURRÍCULUM // PLAYER 01</span>
+                                <h3>Thiago Cuervo</h3>
+                                <p class="cv-role">Técnico en Programación<br>Desarrollo de software y soporte técnico</p>
+                                <div class="cv-chips"><span>EEST N°5</span><span>BERAZATEGUI</span><span>18 AÑOS</span></div>
+                            </div>
+                        </div>
+
+                        <h4>Perfil</h4>
+                        <p>Estudiante de 7° año de Programación en la EEST N°5 de Berazategui, a punto de egresar. Me interesa crear soluciones tecnológicas reales con impacto en la comunidad, combinando desarrollo de software, hardware y soporte técnico.</p>
+
+                        <h4>Datos personales</h4>
+                        <div class="cv-grid">
+                            <div><span>NOMBRE</span><b>Thiago Cuervo</b></div>
+                            <div><span>EDAD</span><b>18 años</b></div>
+                            <div><span>INSTITUCIÓN</span><b>EEST N°5 · Berazategui, Buenos Aires</b></div>
+                            <div><span>ESTADO</span><b>A punto de egresar · 7° año Programación</b></div>
+                            <div><span>IDIOMAS</span><b>Español nativo · Inglés técnico</b></div>
+                            <div><span>UBICACIÓN</span><b>Berazategui, Buenos Aires</b></div>
+                        </div>
+
+                        <h4>Objetivo</h4>
+                        <p>Desarrollar soluciones tecnológicas reales con impacto en la comunidad.</p>
+
+                        <h4>Intereses</h4>
+                        <p>Ciberseguridad, sistemas embebidos y música.</p>
+                        <div class="app-actions">
+                            <a class="app-link primary" href="cv.html" target="_blank">▶ Ver CV completo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Página 2: Escuela -->
+                <div class="book-page page-2">
+                    <div class="page-content">
+                        <h3>PASO POR LA ESCUELA</h3>
+                        <p class="project-lead">Siete años en la <strong>EEST N°5 de Berazategui</strong>, de los talleres de oficios a la programación, los proyectos anuales y el soporte técnico real.</p>
+
+                        <div class="project-stats">
+                            <div><b>7</b><span>AÑOS DE FORMACIÓN</span></div>
+                            <div><b>2</b><span>PROYECTOS ANUALES</span></div>
+                            <div><b>2026</b><span>EGRESO</span></div>
+                        </div>
+
+                        <div class="timeline-view">
+                            <div class="timeline-item">
+                                <span class="year">1.º a 3.º año · Oficios</span>
+                                <p>Trabajos en <strong>carpinteria y herreria</strong>, planos de instalaciones eléctricas y primeras nociones de electrónica. Ahí nació el interés por cómo funcionan las cosas.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">4.º año · Programación</span>
+                                <p>Elegí la especialidad. Primeros pasos en <strong>lógica, bases de datos y armado de PC</strong>; aprendí a montar y configurar un equipo desde cero.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">5.º año · Redes y seguridad</span>
+                                <p>Redes de internet, <strong>ciberseguridad</strong> y programación más avanzada. Configuración de redes WiFi y fundamentos de protección de sistemas.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">6.º año · Desarrollo</span>
+                                <p>Diseño web y creación de aplicaciones con <strong>HTML, CSS, JavaScript, PHP y MySQL</strong>. Primeras interfaces y proyectos con bases de datos y Firebase.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">6.º–7.º · Proyectos anuales</span>
+                                <p><strong>SRIEC-360</strong>: sistema de alarmas con biometría, Arduino y sirenas para emergencias escolares. <strong>FLOW IA</strong>: asistente híbrido con control de PC, memoria y PWA.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">7.º año · Experiencia real</span>
+                                <p>Soporte y reparación de dispositivos fuera de la escuela: <strong>bypass de bloqueos, cambio de baterías y módulos</strong>. También integré la banda oficial de la EEST N°5 como fundador.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">En curso · Título</span>
+                                <p>A punto de egresar con el título oficial de <strong>Técnico en Programación</strong>, con especialización en electrónica y desarrollo de software.</p>
+                            </div>
+                        </div>
+
+                        <h4>Lo que me llevo</h4>
+                        <div class="cv-grid">
+                            <div><span>DESARROLLO</span><b>HTML, CSS, JS, PHP, MySQL, Firebase</b></div>
+                            <div><span>SISTEMAS</span><b>Arduino, Raspberry Pi, Linux, Windows Server</b></div>
+                            <div><span>SEGURIDAD</span><b>Redes WiFi, biometría, ciberseguridad</b></div>
+                            <div><span>HERRAMIENTAS</span><b>Git, GitHub, VS Code, Figma, Tinkercad</b></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Página 3: Tecnologías -->
+                <div class="book-page page-3">
+                    <div class="page-content">
+                        <h3>TECNOLOGÍAS Y HABILIDADES</h3>
+                        <div class="tech-summary">
+                            <div class="tech-category">
+                                <h3>FRONTEND</h3>
+                                <span>HTML5, CSS3, JavaScript, Bootstrap</span>
+                            </div>
+                            <div class="tech-category">
+                                <h3>BACKEND</h3>
+                                <span>PHP, MySQL, Firebase, Node.js</span>
+                            </div>
+                            <div class="tech-category">
+                                <h3>HARDWARE</h3>
+                                <span>Arduino, Raspberry Pi, Linux, Windows Server</span>
+                            </div>
+                            <div class="tech-category">
+                                <h3>SEGURIDAD</h3>
+                                <span>Biometría, redes WiFi y fundamentos de ciberseguridad</span>
+                            </div>
+                            <div class="tech-category">
+                                <h3>HERRAMIENTAS</h3>
+                                <span>Git, GitHub, VS Code y Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyectos (se ordenan por fecha en script.js) -->
+                <div class="book-page page-3-5" data-date="2026-08-12">
+                    <div class="page-content">
+                        <span class="project-tag">PROYECTO ANUAL · INTELIGENCIA ARTIFICIAL</span>
+                        <h3>FLOW IA</h3>
+                        <p class="project-lead">Asistente virtual híbrido que combina <strong>IA conversacional</strong>, <strong>control de Windows</strong> y memoria persistente. Funciona como servidor local y PWA: se usa desde la PC o desde el celular por Wi-Fi.</p>
+
+                        <div class="project-stats">
+                            <div><b>5</b><span>NIVELES DE IA</span></div>
+                            <div><b>100%</b><span>MODO OFFLINE</span></div>
+                            <div><b>PWA</b><span>WEB + MÓVIL</span></div>
+                        </div>
+
+                        <h4>Cómo decide</h4>
+                        <div class="service-list">
+                            <div><b>01 · COMANDOS DE PC</b><span>Abre o cierra apps, ajusta volumen, programa el apagado, busca en Google/YouTube y lee la pantalla con OCR.</span></div>
+                            <div><b>02 · RESPUESTA LOCAL</b><span>Hora, fecha, cálculos y consultas sobre el perfil guardado, sin depender de internet.</span></div>
+                            <div><b>03 · OLLAMA LOCAL</b><span>LLaMA 3.2 corriendo en la propia máquina para conversación sin conexión.</span></div>
+                            <div><b>04 · GROQ CLOUD</b><span>LLaMA 3.3 70B como salto de potencia cuando hay API key y conexión.</span></div>
+                            <div><b>05 · ENGINE + RAG</b><span>Fallback propio con base SQLite, búsqueda TF-IDF y datos en vivo de Wikipedia y DuckDuckGo.</span></div>
+                        </div>
+
+                        <h4>Agente de control</h4>
+                        <p>El módulo <strong>flow_control.py</strong> convierte una instrucción en pasos concretos (ABRIR, CLICK, ESCRIBIR, TECLA, WEB, SCROLL) usando LLaVA para "ver" la pantalla, UI Automation y PyAutoGUI para ejecutarlos. Así Flow puede operar ventanas reales de Windows, no solo responder texto.</p>
+
+                        <h4>Memoria y empatía</h4>
+                        <p>Guarda en <strong>flow_memory.json</strong> datos como nombre, gustos, ciudad o estado de ánimo, detecta causas de tristeza y ajusta el tono de sus respuestas. La interfaz muestra esos recuerdos en tarjetas que se pueden borrar con un clic.</p>
+
+                        <figure class="project-shot">
+                            <img src="Flow%20.png" alt="Interfaz web de Flow AI con el chat, la memoria personal y los atajos de conversación">
+                            <figcaption>Interfaz web: avatar de neón, memoria personal, base de conocimiento y accesos rápidos.</figcaption>
+                        </figure>
+
+                        <h4>Stack y puesta en marcha</h4>
+                        <p>Python + Flask en el backend, HTML/CSS/JS y PWA en el frontend, con Ollama, Groq, Tesseract OCR, SQLite y Capacitor para generar el APK. El <strong>iniciar.bat</strong> detecta Python, instala dependencias, elige el puerto libre y abre la app automáticamente.</p>
+
+                        <h4>Lo que aprendí</h4>
+                        <p>Diseñar una arquitectura por capas con fallback, integrar modelos locales y remotos, y equilibrar una respuesta empática con acciones reales sobre el sistema. También aprendí a documentar y empaquetar el proyecto para que funcione en cualquier PC.</p>
+                    </div>
+                </div>
+                <div class="book-page page-3-5" data-date="2026-04-29">
+                    <div class="page-content">
+                        <span class="project-tag">PROYECTO ANUAL · SEGURIDAD ESCOLAR</span>
+                        <h3>SRIEC-360</h3>
+                        <p class="project-lead"><strong>S</strong>istema de <strong>R</strong>espuesta <strong>I</strong>nmediata ante <strong>E</strong>mergencias <strong>C</strong>ríticas. Un sistema embebido para alertar evacuaciones en la EEST N°5 con acceso controlado y reacción en segundos.</p>
+
+                        <div class="project-stats">
+                            <div><b>&lt; 1 s</b><span>RECONOCIMIENTO</span></div>
+                            <div><b>4</b><span>SIRENAS 12 V</span></div>
+                            <div><b>30 m</b><span>DE CUBERTURA</span></div>
+                        </div>
+
+                        <h4>El problema</h4>
+                        <p>Las alarmas dependían de cadenas manuales de aviso entre alumnos, docentes y directivos, con pérdida de minutos clave. Tampoco había control de quién podía activarlas. La Ley 26.206 y SINAGIR exigen alertas tempranas en establecimientos educativos.</p>
+
+                        <h4>Dos modelos, una meta</h4>
+                        <div class="model-compare">
+                            <div><b>MODELO 1 · PIN</b><span>Teclado 4×4 y botón de pánico. $74.177 ARS. Seguridad media, bajo costo.</span></div>
+                            <div><b>MODELO 2 · HUELLA</b><span>Sensor AS608. $94.526 ARS. Seguridad alta, sin códigos compartidos. Recomendado.</span></div>
+                        </div>
+
+                        <h4>Cómo funciona</h4>
+                        <p>Un Arduino Uno Rev3 gestiona el enrolamiento y la validación de huellas por UART (hasta 162 plantillas). Al coincidir, un relé 5 V cierra el circuito de 12 V y enciende cuatro sirenas Kingvox. Un módulo Ethernet envía <strong>HUELLA_CORRECTA</strong> por UDP al receptor (192.168.1.101:8888), que activa buzzer y LED durante 2 segundos.</p>
+
+                        <figure class="project-shot">
+                            <img src="sriec-interfaz.png" alt="Panel de monitoreo del sistema SRIEC-360">
+                            <figcaption>Panel de monitoreo: estado del sensor, usuarios autorizados e historial de eventos (PHP).</figcaption>
+                        </figure>
+
+                        <figure class="project-shot compact">
+                            <img src="sriec-plano.png" alt="Plano de instalación de las sirenas en el pabellón escolar">
+                            <figcaption>Plano del pabellón: aulas, baños y laboratorio, con sirenas cada ~7 m y el panel junto a preceptoría.</figcaption>
+                        </figure>
+
+                        <h4>Consola de control</h4>
+                        <p>El mismo sistema se opera desde una consola Python con CustomTkinter: <strong>monitoreo en vivo de accesos por UDP</strong>, alta y baja de huellas por HTTP contra la placa y base de datos local. Es la continuación directa del prototipo biométrico.</p>
+                        <details class="code-details"><summary>◈ Ver fragmento de código</summary><pre><code>sock.bind((PC_IP, UDP_PORT))
+data, addr = sock.recvfrom(1024)
+msg = data.decode("utf-8").strip()
+
+if msg.startswith("ACCESO:"):
+    uid = msg.split(":")[1]
+    estado = "PERMITIDO" if uid != "0" else "DENEGADO"</code></pre></details>
+                        <div class="app-actions">
+                            <a class="app-link primary" href="codigo/biogate/app.py" target="_blank">▶ Abrir consola (app.py)</a>
+                            <a class="app-link" href="codigo/biogate/" target="_blank">Abrir carpeta ↗</a>
+                        </div>
+
+                        <h4>Lo que aprendí</h4>
+                        <p>Integrar hardware y software reales: electrónica de potencia, biometría, comunicaciones UDP y una interfaz de gestión. El informe comparó costo, seguridad y velocidad para justificar la elección del modelo biométrico.</p>
+                        <a class="project-link" href="https://www.figma.com/make/lfAEuf7Rts95chUul1bPAs/Interfaz-para-agregar-miembros?fullscreen=1&t=ca7dONgSRusikJPo-1" target="_blank" rel="noopener">Ver maqueta de la interfaz ↗</a>
+                    </div>
+                </div>
+                <div class="book-page page-3-5" data-date="2026-05-15" data-nodate>
+                    <div class="page-content">
+                        <span class="project-tag">GESTIÓN EDUCATIVA · FIREBASE</span>
+                        <h3>Legajos escolares</h3>
+                        <p class="project-lead">Aplicación web para gestionar <strong>legajos de alumnos y docentes</strong> de la escuela, con acceso por código, búsqueda, edición y archivos de imágenes en la nube.</p>
+
+                        <div class="project-stats">
+                            <div><b>2</b><span>SECCIONES</span></div>
+                            <div><b>12</b><span>CAMPOS POR LEGAJO</span></div>
+                            <div><b>FB</b><span>FIRESTORE + STORAGE</span></div>
+                        </div>
+
+                        <h4>Acceso controlado</h4>
+                        <p>El ingreso pide nombre y código. Los códigos viven en la colección <strong>config/codigos</strong> de Firestore (<code>4455</code> alumnos, <code>5544</code> docentes) y la sesión se guarda en <code>sessionStorage</code> para evitar saltos entre secciones.</p>
+
+                        <h4>Gestión de legajos</h4>
+                        <p>Dos tablas (alumnos y docentes) con búsqueda por apellido, nombre, DNI o fecha de nacimiento, alta de nuevos registros y un botón <strong>Ver todo</strong> que abre el legajo completo. Los datos se ordenan por apellido y se actualizan en tiempo real desde Firestore.</p>
+
+                        <h4>Legajo individual</h4>
+                        <p>Cada ficha permite editar hasta 12 campos (datos personales, contacto, tutor, materia, título, observaciones), <strong>subir varias imágenes</strong> a Firebase Storage y descargar, imprimir o eliminar cada archivo. También guardar cambios y borrar el legajo con sus fotos.</p>
+
+                        <details class="code-details"><summary>◈ Ver fragmento de código</summary><pre><code>const q = query(collection(db, 'alumnos'), orderBy('apellido'));
+const snap = await getDocs(q);
+todos = snap.docs.map(d =&gt; ({ id: d.id, ...d.data() }));
+
+// subida de imágenes al Storage
+const refImg = ref(storage, `${tipo}/${id}/${Date.now()}_${file.name}`);
+await uploadBytes(refImg, file);</code></pre></details>
+
+                        <h4>Lo que aprendí</h4>
+                        <p>Trabajar con una base de datos NoSQL en el navegador, separar la lógica por módulos y cuidar la sesión y los permisos. También a resolver el ciclo completo de un archivo: subirlo, listarlo, descargarlo y borrarlo.</p>
+
+                        <div class="app-actions">
+                            <a class="app-link primary" href="codigo/legajos/index.html" target="_blank">▶ Abrir aplicación</a>
+                            <a class="app-link" href="codigo/legajos/README.md" target="_blank">Ver configuración ↗</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="book-page page-3-5" data-date="2026-10-01" data-nodate>
+                    <div class="page-content">
+                        <span class="project-tag">EXPERIENCIA PERSONAL · REPARACIÓN Y SOPORTE</span>
+                        <h3>Soporte técnico</h3>
+                        <p class="project-lead">Reparación y mantenimiento de dispositivos <strong>iOS y Android</strong> fuera del ámbito escolar: diagnóstico, reemplazo de componentes y recuperación de equipos.</p>
+
+                        <div class="project-stats">
+                            <div><b>iOS</b><span>IPHONE / IPAD</span></div>
+                            <div><b>Android</b><span>TERMINALES</span></div>
+                            <div><b>HW</b><span>MÓDULOS Y BATERÍAS</span></div>
+                        </div>
+
+                        <h4>Trabajos realizados</h4>
+                        <div class="service-list">
+                            <div><b>CAMBIO DE BATERÍA</b><span>Diagnóstico de autonomía y fallos de carga, sustitución de la batería y verificación de temperaturas y consumo.</span></div>
+                            <div><b>CAMBIO DE MÓDULOS</b><span>Reemplazo de pantallas, flex y conectores, cámaras y altavoces, con apertura y armado cuidadoso del equipo.</span></div>
+                            <div><b>BYPASS DE BLOQUEO</b><span>Recuperación de dispositivos con bloqueo de activación o cuenta, devolviendo el equipo a un uso normal.</span></div>
+                            <div><b>LIMPIEZA Y MANTENIMIENTO</b><span>Revisión de conectores, ventilación y carcasa, y pruebas finales de funcionamiento.</span></div>
+                        </div>
+
+                        <figure class="project-shot device-shot">
+                            <img src="iphone.jpeg" alt="iPhone abierto durante una reparación, con batería y pantalla expuestas">
+                            <figcaption>Equipo abierto durante una intervención: batería, flex y conectores a la vista.</figcaption>
+                        </figure>
+
+                        <h4>Cómo trabajo</h4>
+                        <p>Primero identifico el síntoma y confirmo la falla con pruebas simples. Después abro el equipo con herramientas adecuadas, desconecto la batería antes de tocar cualquier módulo y reemplazo solo la pieza afectada. Al cerrar, verifico carga, pantalla, cámaras y conectividad para asegurar que todo funcione.</p>
+
+                        <h4>Lo que aprendí</h4>
+                        <p>Paciencia y precisión: los flex son frágiles, cada tornillo tiene su lugar y una mala conexión puede arruinar horas de trabajo. También aprendí a comunicar al cliente qué se puede reparar, cuánto cuesta y qué riesgos tiene cada intervención.</p>
+                    </div>
+                </div>
+
+                <!-- 25/08/2026 · Web app -->
+                <div class="book-page page-3-5" data-date="2026-08-25">
+                    <div class="page-content">
+                        <span class="project-tag">WEB APP · 25 AGOSTO 2026</span>
+                        <h3>Que no te falte el cubierto</h3>
+                        <p class="project-lead">Plataforma de videos de cocina estilo TikTok con <strong>registro e inicio de sesión en localStorage</strong>, feed con reproducción, carga de videos, likes, guardados, perfiles y panel de tendencias. Todo funciona sin backend.</p>
+                        <details class="code-details"><summary>◈ Ver fragmento de código</summary><pre><code>const users = JSON.parse(
+  localStorage.getItem('cubiento_users') || '[]'
+);
+const found = users.find(
+  u =&gt; (u.username === username || u.email === username)
+     &amp;&amp; u.password === password
+);
+if (found) { currentUser = found; showApp(); }</code></pre></details>
+                        <h4>Lo que aprendí</h4>
+                        <p>Manejar estado y persistencia en el navegador, construir una interfaz completa y darle una experiencia de uso fluida sin depender de un servidor.</p>
+                        <div class="app-actions">
+                            <a class="app-link primary" href="codigo/cubierto/index.html" target="_blank">▶ Abrir aplicación</a>
+                            <a class="app-link" href="codigo/cubierto/script.js" target="_blank">Ver script.js ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 23/11/2026 · Forrajeria Mis Viejos -->
+                <div class="book-page page-3-5" data-date="2026-11-23">
+                    <div class="page-content">
+                        <span class="project-tag">GESTIÓN COMERCIAL · 23 NOVIEMBRE 2026</span>
+                        <h3>Forrajeria Mis Viejos</h3>
+                        <p class="project-lead">Sistema interno para una forrajería: <strong>catálogo, inventario, distribuidoras y pedidos</strong> en una sola app, sin backend y con datos guardados en el navegador.</p>
+
+                        <div class="project-stats">
+                            <div><b>4</b><span>MÓDULOS</span></div>
+                            <div><b>JS</b><span>LOCALSTORAGE</span></div>
+                            <div><b>0</b><span>SERVIDOR</span></div>
+                        </div>
+
+                        <h4>Los módulos</h4>
+                        <div class="service-list">
+                            <div><b>CATÁLOGO</b><span>Productos con foto, precio y estado de stock, filtros por alimento, semilla o accesorio y buscador por nombre o descripción.</span></div>
+                            <div><b>INVENTARIO</b><span>Tabla con alta y edición de productos, ajuste rápido de stock y alertas cuando el stock está bajo o agotado.</span></div>
+                            <div><b>DISTRIBUIDORAS</b><span>Contactos con WhatsApp, persona de referencia y notas de entrega, con acceso directo para escribirles.</span></div>
+                            <div><b>PEDIDOS</b><span>Se arman con varios productos y cantidades, calculan el total, cambian de estado y se envían por WhatsApp a la distribuidora.</span></div>
+                        </div>
+
+                        <details class="code-details"><summary>◈ Ver fragmento de código</summary><pre><code>function aplicarStockPedido(pedido, signo) {
+  (pedido.items || []).forEach(i =&gt; {
+    const prod = productos.find(p =&gt; p.id === i.productoId);
+    if (prod) prod.stock = Math.max(0,
+      (Number(prod.stock) || 0) + signo * (Number(i.cantidad) || 0));
+  });
+}
+// al marcar "Recibido" suma stock; al cancelar lo descuenta</code></pre></details>
+
+                        <h4>Extras y aprendizaje</h4>
+                        <p>Incluye exportar e importar un respaldo JSON y restaurar los datos de prueba. Aprendí a mantener coherentemente los datos entre módulos: un pedido recibido actualiza el inventario, el catálogo y las alertas al mismo tiempo.</p>
+                        <div class="app-actions">
+                            <a class="app-link primary" href="codigo/forrajeria/index.html" target="_blank">▶ Abrir aplicación</a>
+                            <a class="app-link" href="codigo/forrajeria/app.js" target="_blank">Ver app.js ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 25/11/2026 · TOTEM (proyecto más reciente) -->
+                <div class="book-page page-3-5" data-date="2026-11-25">
+                    <div class="page-content">
+                        <span class="project-tag">SISTEMA EMBEBIDO WEB · SEP / NOV 2026</span>
+                        <h3>TOTEM</h3>
+                        <p class="project-lead">Un totem que <strong>detecta cuándo alguien se acerca y lo saluda</strong> con frases que presentan la escuela, mientras una cara dibujada en el navegador habla y sincroniza los movimientos de la boca.</p>
+
+                        <div class="project-stats">
+                            <div><b>3 s</b><span>PRESENCIA CONTINUA</span></div>
+                            <div><b>PIR</b><span>SENSOR EN PIN 7</span></div>
+                            <div><b>JS</b><span>CANVAS + WEBSERIAL</span></div>
+                        </div>
+
+                        <h4>Arquitectura</h4>
+                        <p>Dos procesos que se comunican por <strong>puerto serie a 9600 baudios</strong>: un Arduino con sensor PIR detecta movimiento y, si la presencia se mantiene 3 segundos, envía <strong>PRESENCIA</strong>. El navegador escucha por WebSerial, elige el siguiente audio y anima la boca con <strong>visemas</strong> (archivos WAV + JSON con tiempos y formas de boca).</p>
+
+                        <details class="code-details"><summary>◈ Ver fragmento de código</summary><pre><code>// Firmware: dispara tras 3 s continuos y respeta cooldown
+if (estadoPIR == HIGH &amp;&amp; presenceStartTime == 0)
+    presenceStartTime = millis();
+
+if (millis() - presenceStartTime &gt;= 3000 &amp;&amp; !bloqueado) {
+    Serial.println("PRESENCIA");
+    presenceStartTime = 0;
+}</code></pre></details>
+
+                        <h4>Frontend</h4>
+                        <p>Toda la lógica de reproducción está en el navegador: normaliza los visemas, dibuja la cara en un <code>canvas</code> con respiración, parpadeo y formas de boca (reposo, ancho, alto, redonda), y encadena los audios en orden. El puerto serie se abre después de un clic del usuario, como exige WebSerial en Chrome/Edge.</p>
+
+                        <h4>Antecedente: Monumento interactivo</h4>
+                        <p>Antes del totem desarrollamos, en <strong>septiembre de 2026</strong>, un sistema de difusión histórica para la Plaza Rigolleau entregado a la Municipalidad de Berazategui. También usaba un PIR con filtro de 3 segundos, pero la salida era un DFPlayer con relatos grabados en lugar de una cara animada.</p>
+                        <figure class="project-shot compact"><img src="monumento-esquema.jpeg" alt="Esquema de conexiones del Monumento interactivo con PIR y DFPlayer"><figcaption>Arduino UNO, PIR en pin 7 y DFPlayer por SoftwareSerial.</figcaption></figure>
+                        <details class="code-details"><summary>◈ Ver código del monumento</summary><pre><code>if (pirState == HIGH &amp;&amp; presenceStartTime == 0)
+    presenceStartTime = millis();
+
+if (millis() - presenceStartTime &gt;= 3000 &amp;&amp; !myMP3.isPlaying()) {
+    myMP3.playNext();
+    presenceStartTime = 0;
+}</code></pre></details>
+                        <div class="app-actions">
+                            <a class="app-link" href="codigo/monumento/monumento.ino" target="_blank">Ver código .ino ↗</a>
+                            <a class="app-link" href="codigo/monumento/informe.pdf" target="_blank">Ver informe ↗</a>
+                        </div>
+
+                        <h4>Lo que aprendí</h4>
+                        <p>Coordinar hardware y navegador en tiempo real, sincronizar audio con animación y controlar falsos disparos con temporizadores y estados de bloqueo.</p>
+                        <div class="app-actions">
+                            <a class="app-link primary" href="codigo/totem/documentacion.pdf" target="_blank">▶ Ver documentación PDF</a>
+                            <a class="app-link" href="https://github.com/gonzalezzalan/TOTEM" target="_blank" rel="noopener">Ver repositorio ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Página 4: Logros -->
+                <div class="book-page page-4">
+                    <div class="page-content">
+                        <h3>EXPERIENCIAS DESTACADAS</h3>
+                        <div class="achievements-list">
+                            <div class="achievement-item">
+                                <h3>TÉCNICO EN PROGRAMACIÓN</h3>
+                                <p>A punto de egresar con título oficial de EEST N°5.</p>
+                            </div>
+                            <div class="achievement-item">
+                                <h3>SOPORTE DE DISPOSITIVOS</h3>
+                                <p>Experiencia personal fuera de la escuela en reparación y soporte de dispositivos iOS y Android, incluyendo bypass.</p>
+                            </div>
+                            <div class="achievement-item">
+                                <h3>PROYECTO INSTITUCIONAL</h3>
+                                <p>Sistema de legajos adoptado por la institución educativa.</p>
+                            </div>
+                            <div class="achievement-item">
+                                <h3>LÍDER DE BANDA</h3>
+                                <p>Fundador y cabecilla de la banda oficial EEST N°5.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Página 5: Hobbies -->
+                <div class="book-page page-5">
+                    <div class="page-content">
+                        <h3>INTERESES PERSONALES</h3>
+                        <p>Además de mi formación técnica, dedico tiempo a la música y a proyectos personales fuera del colegio.</p>
+                        <div class="hobbies-grid">
+                            <div class="hobby-item">
+                                <h3>CANTO</h3>
+                                <p>Voz principal, música como expresión fuera de la pantalla.</p>
+                            </div>
+                            <div class="hobby-item">
+                                <h3>PRODUCCIÓN MUSICAL</h3>
+                                <p>Producción y composición de tracks, del código a los beats.</p>
+                            </div>
+                            <div class="hobby-item">
+                                <h3>BANDA DE MÚSICA - EEST N°5</h3>
+                                <p>Fundador y cabecilla de la banda oficial del colegio.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Página 6: Contacto -->
+                <div class="book-page page-6">
+                    <div class="page-content">
+                        <h3>CONTACTO</h3>
+                        <div class="contact-info">
+                            <p><strong>GMAIL:</strong> thiagotomascuervo108@gmail.com</p>
+                            <p><strong>WHATSAPP:</strong> +54 9 11 3834-9837</p>
+                            <p><strong>UBICACIÓN:</strong> Berazategui, Buenos Aires</p>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/Cuervook" target="_blank" rel="noopener" class="s-link">GITHUB ↗</a>
+                            <a href="https://www.linkedin.com/in/thiago-tomas-demetrio-cuervo-66b4723a8/" target="_blank" rel="noopener" class="s-link">LINKEDIN ↗</a>
+                        </div>
+                        <p class="contact-note">¿Querés conversar sobre un proyecto? Escribime por correo o WhatsApp.</p>
+                        <a class="mail-button" href="mailto:thiagotomascuervo108@gmail.com">Escribir un correo ↗</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Controles tipo HUD -->
+        <nav class="book-navigation" aria-label="Navegación del libro">
+            <button id="previous" type="button">◀ <span>Anterior</span></button>
+            <div class="nav-center">
+                <span id="page-status" aria-live="polite">Portada</span>
+                <div class="nav-progress"><i id="nav-progress-fill"></i></div>
+            </div>
+            <button id="next" type="button"><span>ABRIR LIBRO</span> ▶</button>
+        </nav>
+
+        <p class="hud-hint" aria-hidden="true">← → NAVEGAR &nbsp;·&nbsp; ESC VOLVER AL MENÚ</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

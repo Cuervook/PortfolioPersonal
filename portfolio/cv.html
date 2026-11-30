@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV — Thiago Tomás Cuervo</title>
+<style>
+@page { size: A4; margin: 10mm; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #e9edec; color: #24363b; font: 11px/1.35 'Segoe UI', Arial, sans-serif; }
+.hoja {
+  position: relative;
+  width: 100%;
+  min-height: 277mm;
+  margin: 20px auto;
+  background: #fff;
+  box-shadow: 0 10px 40px rgba(0,0,0,.18);
+  display: grid;
+  grid-template-columns: 54mm 1fr;
+}
+/* Columna izquierda */
+.lateral { background: #16353e; color: #d8e8ea; padding: 16px 13px; }
+.lateral h2 {
+  font: 600 9.5px 'Segoe UI', sans-serif; letter-spacing: .13em; text-transform: uppercase;
+  color: #4de3ff; border-bottom: 1px solid rgba(77,227,255,.35);
+  padding-bottom: 4px; margin: 14px 0 8px;
+}
+.lateral h2:first-child { margin-top: 0; }
+.dato { margin-bottom: 7px; }
+.dato b { display: block; font-size: 8px; letter-spacing: .1em; color: #7fb3bd; text-transform: uppercase; }
+.dato span, .dato a { font-size: 10.5px; color: #e6f4f6; text-decoration: none; overflow-wrap: anywhere; }
+.lista { margin: 0; padding-left: 13px; }
+.lista li { margin-bottom: 4px; font-size: 10.5px; }
+.tag {
+  display: inline-block; font-size: 9px; color: #cdeef2;
+  border: 1px solid rgba(77,227,255,.4); padding: 2px 5px;
+  margin: 0 3px 4px 0; background: rgba(77,227,255,.07);
+}
+/* Columna derecha */
+.principal { padding: 16px 20px; }
+header h1 { font: 700 23px 'Segoe UI', sans-serif; margin: 0; color: #16353e; letter-spacing: -.02em; }
+header .rol { font-size: 11.5px; color: #1d6b78; font-weight: 600; margin: 2px 0 8px; }
+.linea { height: 2px; width: 60px; background: linear-gradient(90deg,#4de3ff,#ff4f9c); margin-bottom: 12px; }
+h2.titulo {
+  font: 700 10px 'Segoe UI', sans-serif; letter-spacing: .13em; text-transform: uppercase;
+  color: #16353e; border-bottom: 1.5px solid #dce8e8;
+  padding-bottom: 3px; margin: 12px 0 7px;
+}
+p { margin: 0 0 6px; }
+.proyecto { margin-bottom: 8px; }
+.proyecto .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.proyecto h3 { font-size: 11px; margin: 0; color: #1b4b55; }
+.proyecto .fecha { font-size: 8.5px; color: #6a858b; white-space: nowrap; letter-spacing: .04em; }
+.proyecto p, .trabajo p { font-size: 10.5px; color: #44585d; margin: 2px 0 0; }
+strong { color: #1d6b78; }
+.trabajo { margin-bottom: 9px; }
+.trabajo h3 { font-size: 11px; margin: 0; color: #1b4b55; }
+.trabajo span { font-size: 8.5px; color: #6a858b; }
+.educ { font-size: 10.5px; }
+footer { margin-top: 10px; font-size: 8.5px; color: #7f9295; text-align: right; }
+
+@media print {
+  html, body { margin: 0; padding: 0; background: #fff; }
+  .hoja {
+    margin: 0;
+    box-shadow: none;
+    min-height: 0;
+    height: auto;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .lateral, .linea { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media screen and (max-width: 760px) {
+  .hoja { grid-template-columns: 1fr; margin: 0; min-height: auto; }
+  .lateral { padding: 16px; }
+  .principal { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <aside class="lateral">
+    <h2>Contacto</h2>
+    <div class="dato"><b>Gmail</b><a href="mailto:thiagotomascuervo108@gmail.com">thiagotomascuervo108@gmail.com</a></div>
+    <div class="dato"><b>WhatsApp</b><span>+54 9 11 3834-9837</span></div>
+    <div class="dato"><b>GitHub</b><a href="https://github.com/Cuervook">github.com/Cuervook</a></div>
+    <div class="dato"><b>LinkedIn</b><a href="https://www.linkedin.com/in/thiago-tomas-demetrio-cuervo-66b4723a8/">Thiago Tomás Demetrio Cuervo</a></div>
+    <div class="dato"><b>Ubicación</b><span>Berazategui, Buenos Aires</span></div>
+
+    <h2>Habilidades</h2>
+    <ul class="lista">
+      <li>Comunicación y trabajo en equipo</li>
+      <li>Liderazgo y resolución de problemas</li>
+      <li>Adaptabilidad y proactividad</li>
+      <li>Documentación técnica</li>
+      <li>Criterio técnico y aprendizaje autónomo</li>
+    </ul>
+
+    <h2>Idiomas</h2>
+    <div class="dato"><b>Español</b><span>Nativo</span></div>
+    <div class="dato"><b>Inglés</b><span>Técnico</span></div>
+
+    <h2>Tecnologías</h2>
+    <div>
+      <span class="tag">HTML / CSS / JS</span><span class="tag">PHP / MySQL</span>
+      <span class="tag">Firebase</span><span class="tag">Node.js</span>
+      <span class="tag">Python / Flask</span><span class="tag">React Native</span>
+      <span class="tag">Arduino</span><span class="tag">Raspberry Pi</span>
+      <span class="tag">Linux / Windows Server</span><span class="tag">Git / GitHub</span>
+      <span class="tag">Figma / Tinkercad</span><span class="tag">Ollama / Groq</span>
+    </div>
+
+    <h2>Intereses</h2>
+    <div class="dato"><span>Ciberseguridad · sistemas embebidos · música</span></div>
+  </aside>
+
+  <main class="principal">
+    <header>
+      <h1>Thiago Tomás Cuervo</h1>
+      <div class="rol">Técnico en Programación · Desarrollo de software y soporte técnico</div>
+      <div class="linea"></div>
+    </header>
+
+    <h2 class="titulo">Sobre mí</h2>
+    <p>Estudiante de 7.º año de Programación en la EEST N.º 5 de Berazategui, a punto de egresar con el título de Técnico en Programación. Creo soluciones tecnológicas reales combinando software, electrónica y soporte técnico.</p>
+
+    <h2 class="titulo">Proyectos</h2>
+    <div class="proyecto"><div class="cab"><h3>SRIEC-360 — alertas escolares</h3><span class="fecha">ABR 2026</span></div>
+      <p>Sistema embebido con PIN y huella (AS608) que activa 4 sirenas de 12 V. Incluye consola Python con monitoreo UDP y carga de huellas por HTTP.</p></div>
+    <div class="proyecto"><div class="cab"><h3>Legajos escolares</h3><span class="fecha">MAY 2026</span></div>
+      <p>Gestión de legajos de alumnos y docentes con <strong>Firebase</strong>: acceso por código, búsqueda, edición y subida de imágenes.</p></div>
+    <div class="proyecto"><div class="cab"><h3>FLOW IA — asistente híbrido</h3><span class="fecha">AGO 2026</span></div>
+      <p>Cinco niveles de IA: comandos de PC, respuestas locales, Ollama, Groq y motor propio con RAG. Memoria persistente y PWA.</p></div>
+    <div class="proyecto"><div class="cab"><h3>Que no te falte el cubierto</h3><span class="fecha">AGO 2026</span></div>
+      <p>Web app estilo TikTok con localStorage, feed, carga de videos, likes, guardados y perfiles.</p></div>
+    <div class="proyecto"><div class="cab"><h3>TOTEM — interacción por presencia</h3><span class="fecha">SEP–NOV 2026</span></div>
+      <p>Sensor PIR y cara animada en el navegador con WebSerial y visemas. Antecedente: monumento para la Municipalidad.</p></div>
+    <div class="proyecto"><div class="cab"><h3>Forrajeria Mis Viejos</h3><span class="fecha">NOV 2026</span></div>
+      <p>Catálogo, inventario, distribuidoras y pedidos por WhatsApp con actualización automática de stock. Respaldo JSON.</p></div>
+
+    <h2 class="titulo">Experiencia</h2>
+    <div class="trabajo"><h3>Soporte y reparación iOS / Android</h3><span>ACTIVIDAD INDEPENDIENTE</span>
+      <p>Cambio de baterías y módulos, limpieza y recuperación de dispositivos con bloqueo; asesoramiento al cliente.</p></div>
+    <div class="trabajo"><h3>Banda oficial EEST N.º 5 — fundador y líder</h3><span>2024–2026</span>
+      <p>Coordinación de ensayos, actuaciones en actos escolares, voz principal y producción musical.</p></div>
+    <div class="trabajo"><h3>Proyectos institucionales y municipales</h3><span>2026</span>
+      <p>Sistema de legajos adoptado por la escuela y dispositivo histórico para la Plaza Rigolleau.</p></div>
+
+    <h2 class="titulo">Educación</h2>
+    <div class="educ"><p><b>Escuela Técnica N.º 5 “Dr. Manuel Sadosky”</b> · Berazategui · Técnico en Programación · 7.º año · Egreso 2026</p></div>
+
+    <footer>Código y proyectos: github.com/Cuervook</footer>
+  </main>
+
+</div>
+</body>
+</html>

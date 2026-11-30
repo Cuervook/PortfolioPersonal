@@ -1,0 +1,166 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; color: #222; }
+
+/* ── NAV ── */
+nav {
+  background: #1a3a5c;
+  color: #fff;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav h1 { font-size: 1.2rem; letter-spacing: 1px; }
+nav span { font-size: .9rem; opacity: .8; }
+nav button {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: .85rem;
+}
+
+/* ── LEGAJO ── */
+.legajo-wrap { max-width: 860px; margin: 30px auto; padding: 0 20px; }
+.legajo-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(0,0,0,.1);
+  padding: 32px;
+}
+
+.legajo-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+.legajo-header img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #1a3a5c;
+}
+.legajo-header h2 { color: #1a3a5c; font-size: 1.5rem; }
+.legajo-header p  { color: #666; font-size: .9rem; }
+
+.legajo-section { margin-bottom: 24px; }
+.legajo-section h3 {
+  color: #1a3a5c;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #e0e8f0;
+  padding-bottom: 6px;
+}
+
+.campo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+.campo label { display: block; font-size: .78rem; color: #888; margin-bottom: 4px; }
+.campo input, .campo textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1.5px solid #ccc;
+  border-radius: 7px;
+  font-size: .9rem;
+  outline: none;
+  background: #f9fbfd;
+  transition: border .2s;
+}
+.campo input:focus, .campo textarea:focus { border-color: #2980b9; background: #fff; }
+.campo textarea { resize: vertical; min-height: 70px; }
+
+/* ── IMÁGENES ── */
+.imgs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+  margin-top: 10px;
+}
+.img-item {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+.img-item img { width: 100%; height: 140px; object-fit: cover; display: block; }
+.img-item .img-actions {
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  background: #f0f4f8;
+  justify-content: center;
+}
+.img-item .img-actions button {
+  flex: 1;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: .78rem;
+}
+.btn-download { background: #2980b9; color: #fff; }
+.btn-print    { background: #8e44ad; color: #fff; }
+.btn-del-img  { background: #e74c3c; color: #fff; }
+
+.upload-area {
+  border: 2px dashed #2980b9;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  color: #2980b9;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: .9rem;
+  transition: background .2s;
+  display: block;
+}
+.upload-area:hover { background: #eaf3fb; }
+.upload-area input { display: none; }
+
+/* ── ACCIONES ── */
+.legajo-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+.btn-save   { background: #27ae60; color: #fff; border: none; padding: 10px 24px; border-radius: 8px; cursor: pointer; font-size: .95rem; }
+.btn-back   { background: #7f8c8d; color: #fff; border: none; padding: 10px 24px; border-radius: 8px; cursor: pointer; font-size: .95rem; }
+.btn-delete { background: #e74c3c; color: #fff; border: none; padding: 10px 24px; border-radius: 8px; cursor: pointer; font-size: .95rem; }
+.btn-save:hover   { background: #219150; }
+.btn-back:hover   { background: #636e72; }
+.btn-delete:hover { background: #c0392b; }
+
+/* ── TOAST ── */
+.toast {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  background: #27ae60;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: .9rem;
+  opacity: 0;
+  transition: opacity .3s;
+  z-index: 200;
+}
+.toast.show { opacity: 1; }
+.toast.error { background: #e74c3c; }
+
+@media print {
+  nav, .legajo-actions, .upload-area, .img-actions, .btn-del-img { display: none !important; }
+  body { background: #fff; }
+  .legajo-card { box-shadow: none; }
+}
+
+@media (max-width: 600px) {
+  .legajo-header { flex-direction: column; text-align: center; }
+}
